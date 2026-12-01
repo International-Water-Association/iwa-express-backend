@@ -147,6 +147,7 @@ const PROXY_TOKEN_ROUTES = [
 
 // Get renewal contact data
 { method: 'POST', path: '/renewal/get-renewal-contact-data' },
+{method: 'POST', path: '/contact/create-bulk-renewal-sales-orders'},
 
 // Get renewal path
 { method: 'POST', path: '/renewal/get-renew-path' },
