@@ -134,7 +134,28 @@ const USER_TOKEN_ROUTES = [
 ];
 
 const PROXY_TOKEN_ROUTES = [
+// Bulk Membership Renewal Portal
 
+// Validate member email
+{ method: 'POST', path: '/membership/validateEmail' },
+
+// Get membership pricing
+{ method: 'POST', path: '/membership/getPrice' },
+
+// Get membership subscriptions
+{ method: 'POST', path: '/renewal/get-subscription' },
+
+// Get renewal contact data
+{ method: 'POST', path: '/renewal/get-renewal-contact-data' },
+
+// Get renewal path
+{ method: 'POST', path: '/renewal/get-renew-path' },
+
+// Get subscription plans
+{ method: 'POST', path: '/renewal/get-splan' },
+
+// Bulk renewal Sales Order creation
+{ method: 'POST', path: '/contact/create-bulk-renewal-sales-orders' },
   // Contact
   { method: 'GET', path: '/contact/get-contact/:id' },
   { method: 'POST', path: '/contact/updateprivacy' },
