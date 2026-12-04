@@ -286,6 +286,7 @@ const PROXY_TOKEN_ROUTES = [
   { method: 'GET', path: '/learn-infographics' },
   { method: 'GET', path: '/learn-courses' },
   { method: 'POST', path: '/content-lib/get-documents' },
+    { method: 'POST', path: '/content-lib/get-source-documents' },
   { method: 'GET', path: '/featured-publications' },
   { method: 'GET', path: '/most-read-articles' },
   { method: 'POST', path: '/featured-publications/most-read' },
